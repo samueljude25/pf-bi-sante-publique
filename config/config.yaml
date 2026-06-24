@@ -1,0 +1,90 @@
+# =============================================================================
+# config.yaml
+# Configuration générale du projet — Dashboard de pilotage sanitaire
+# Projet : Santé Publique Congo | Samuel Jude Sendzi
+# =============================================================================
+
+projet:
+  nom: "Dashboard de Pilotage Sanitaire — Congo"
+  version: "1.0.0"
+  auteur: "Samuel Jude Sendzi"
+  role: "Chef de Projet Digital & Consultant SI"
+  organisation: "Brazzaville, République du Congo"
+  date_creation: "2025-01-01"
+
+# ──────────────────────────────────────────────
+# Sources de données
+# ──────────────────────────────────────────────
+sources_donnees:
+  mode: "csv"   # csv | mysql | api
+
+  csv:
+    repertoire: "data/raw"
+    encodage: "utf-8"
+    separateur: ","
+    fichiers:
+      patients:           "patients.csv"
+      consultations:      "consultations.csv"
+      maladies:           "maladies.csv"
+      structures_sante:   "structures_sante.csv"
+      personnel_medical:  "personnel_medical.csv"
+      medicaments:        "medicaments.csv"
+      stocks_medicaments: "stocks_medicaments.csv"
+
+  mysql:
+    host:     "localhost"
+    port:     3306
+    database: "sante_publique_congo"
+    user:     "${DB_USER}"      # Variable d'environnement
+    password: "${DB_PASSWORD}"  # Variable d'environnement
+    charset:  "utf8mb4"
+
+# ──────────────────────────────────────────────
+# Paramètres d'analyse
+# ──────────────────────────────────────────────
+analyse:
+  # Période d'analyse par défaut
+  annee_debut: 2024
+  annee_fin:   2025
+
+  # Population de référence par région (estimations fictives)
+  populations_regions:
+    Brazzaville: 2000000
+    Kouilou:     1100000
+    Niari:        250000
+    Cuvette:      180000
+    Likouala:     130000
+    Sangha:        95000
+    Lékoumou:      80000
+    Pool:         140000
+    Bouenza:      200000
+
+  # Taux de conversion hospitalisation (% des consultations)
+  taux_hospitalisation_moyen: 0.30
+
+  # Minimum de cas pour un calcul statistique significatif
+  seuil_significativite: 10
+
+# ──────────────────────────────────────────────
+# Prévisions
+# ──────────────────────────────────────────────
+previsions:
+  horizon_jours: 7
+  methode: "mma_ponderee"   # mma_ponderee | regression | decomposition
+
+# ──────────────────────────────────────────────
+# Sorties et rapports
+# ──────────────────────────────────────────────
+sorties:
+  repertoire_rapports:  "rapports"
+  repertoire_processed: "data/processed"
+  format_rapport:       "markdown"    # markdown | html | pdf
+  encodage_sortie:      "utf-8"
+
+# ──────────────────────────────────────────────
+# Logging
+# ──────────────────────────────────────────────
+logging:
+  niveau:    "INFO"     # DEBUG | INFO | WARNING | ERROR
+  fichier:   "logs/sante_publique.log"
+  rotation:  "weekly"

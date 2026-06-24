@@ -1,0 +1,39 @@
+# =============================================================================
+# requirements.txt
+# Dépendances Python — Dashboard de pilotage sanitaire
+# Projet : Santé Publique Congo | Samuel Jude Sendzi
+# =============================================================================
+# Installation :
+#   pip install -r requirements.txt
+# =============================================================================
+
+# ── Manipulation de données ───────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+
+# ── Configuration ─────────────────────────────────────────────────────────────
+pyyaml>=6.0
+
+# ── Statistiques et modélisation ─────────────────────────────────────────────
+scipy>=1.10.0
+
+# ── Prévisions (optionnel — nécessite Python 3.8+) ────────────────────────────
+# statsmodels>=0.14.0   # Pour la décomposition saisonnière ARIMA
+# prophet>=1.1.4        # Pour les prévisions avancées Facebook Prophet
+
+# ── Visualisation (optionnel — pour les analyses Python standalone) ───────────
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+# plotly>=5.14.0
+
+# ── Génération de rapports ────────────────────────────────────────────────────
+# jinja2>=3.1.0         # Pour les templates HTML de rapport
+# markdown>=3.4.0       # Pour le rendu Markdown → HTML
+
+# ── Connexion base de données ─────────────────────────────────────────────────
+# mysql-connector-python>=8.0.0  # Connecteur MySQL officiel
+# sqlalchemy>=2.0.0              # ORM pour requêtes SQL avancées
+# pymysql>=1.1.0                 # Alternative légère à mysql-connector
+
+# ── Utilitaires ───────────────────────────────────────────────────────────────
+python-dateutil>=2.8.0   # Manipulation avancée des dates

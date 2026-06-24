@@ -1,0 +1,16 @@
+code_maladie,nom_maladie,categorie,agent_pathogene,declaration_obligatoire,seuil_alerte_hebdo,duree_moyenne_sejour_jours,taux_letalite_ref_pct
+MAL,Paludisme,Infectieuse,Plasmodium falciparum,Oui,28,8.9,5.78
+DIA,Diarrhée aiguë,Infectieuse,Bactérienne/Virale,Non,7,9.9,6.3
+IRA,Infection respiratoire aiguë,Infectieuse,Virale/Bactérienne,Non,10,12.3,7.0
+HTA,Hypertension artérielle,Chronique,Idiopathique,Non,29,5.3,5.27
+DIA2,Diabète de type 2,Chronique,Métabolique,Non,28,4.0,3.16
+VIH,VIH/SIDA,Infectieuse,VIH-1,Oui,47,5.2,7.52
+TUB,Tuberculose,Infectieuse,Mycobacterium tuberculosis,Oui,46,2.9,5.26
+MAL_ENF,Malnutrition aiguë sévère,Nutritionnelle,Carence protéino-calorique,Non,39,10.7,1.73
+TRA,Traumatisme/Accident,Traumatique,Cause externe,Non,29,5.2,7.44
+PAL_GRV,Paludisme grave,Infectieuse,Plasmodium falciparum,Oui,49,8.7,5.63
+MEN,Méningite,Infectieuse,Bactérienne/Virale,Oui,8,4.7,0.74
+TYP,Typhoïde,Infectieuse,Salmonella typhi,Oui,25,6.8,1.0
+RAG,Rage,Infectieuse,Lyssavirus,Oui,41,12.5,2.86
+CHO,Choléra,Infectieuse,Vibrio cholerae,Oui,46,8.0,7.14
+ROU,Rougeole,Infectieuse,Paramyxovirus,Oui,46,7.5,2.49

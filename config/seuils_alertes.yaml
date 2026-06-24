@@ -1,0 +1,149 @@
+# =============================================================================
+# seuils_alertes.yaml
+# Configuration des seuils d'alerte — Dashboard de pilotage sanitaire
+# Projet : Santé Publique Congo | Samuel Jude Sendzi
+# =============================================================================
+# Ce fichier définit tous les seuils déclenchant des alertes dans le système.
+# Modifier ces valeurs pour adapter les alertes au contexte local.
+# Les valeurs de référence sont issues des recommandations OMS pour l'Afrique.
+# =============================================================================
+
+# ──────────────────────────────────────────────
+# Indicateurs de mortalité
+# ──────────────────────────────────────────────
+mortalite:
+  # Taux de mortalité global (%) — seuil de vigilance et critique
+  vigilance:  5.0    # Au-dessus de 5% : vigilance renforcée
+  critique:   10.0   # Au-dessus de 10% : alerte critique — audit clinique requis
+
+  # Mortalité pédiatrique (< 5 ans) — seuil OMS Afrique subsaharienne
+  pediatrique_vigilance: 3.0
+  pediatrique_critique:  7.0
+
+  # Létalité par pathologie — écart toléré vs référence OMS (points %)
+  ecart_letalite_acceptable: 2.0   # ± 2 points = normal
+  ecart_letalite_alerte:     5.0   # > 5 points = alerte
+
+# ──────────────────────────────────────────────
+# Occupation des lits
+# ──────────────────────────────────────────────
+occupation_lits:
+  # Taux d'occupation (%) — OMS recommande 80-90% pour un fonctionnement optimal
+  faible_activite:  50.0   # < 50% : structure sous-utilisée
+  sous_optimal:     60.0   # 50-80% : activité inférieure aux attentes
+  optimal_min:      80.0   # 80-90% : zone optimale OMS
+  optimal_max:      90.0
+  surcharge:       100.0   # > 100% : surcharge — risque qualité des soins
+  surcharge_critique: 120.0  # > 120% : crise de capacité
+
+  # Durée Moyenne de Séjour (DMS) — écart toléré vs référence (jours)
+  ecart_dms_acceptable: 2.0
+  ecart_dms_alerte:     5.0
+
+# ──────────────────────────────────────────────
+# Stocks et médicaments
+# ──────────────────────────────────────────────
+stocks:
+  # Jours de couverture minimaux pour chaque catégorie
+  couverture_min_jours:        30   # En dessous de 30 jours : alerte
+  couverture_critique_jours:   14   # En dessous de 14 jours : urgent
+  couverture_rupture_jours:     7   # En dessous de 7 jours : rupture imminente
+
+  # Stock de sécurité (multiple du stock minimum d'alerte)
+  multiplicateur_stock_securite: 1.5  # Stock sécurité = seuil alerte × 1.5
+
+  # Taux de disponibilité médicaments essentiels (%)
+  disponibilite_cible:   90.0   # Objectif : 90% des références disponibles
+  disponibilite_alerte:  80.0   # < 80% : alerte disponibilité
+  disponibilite_critique: 70.0  # < 70% : crise d'approvisionnement
+
+# ──────────────────────────────────────────────
+# Surveillance épidémique
+# ──────────────────────────────────────────────
+epidemie:
+  # Facteur d'alerte épidémique (multiple du seuil hebdomadaire OMS)
+  facteur_alerte:    1.0   # Cas/semaine >= seuil OMS → ALERTE
+  facteur_vigilance: 0.75  # Cas/semaine >= 75% du seuil → VIGILANCE
+
+  # Seuils spécifiques par pathologie à déclaration obligatoire
+  # (cas détectés par semaine — valeurs de référence OMS/Congo)
+  pathologies_prioritaires:
+    MAL:      # Paludisme
+      seuil_alerte:    30
+      seuil_vigilance: 22
+    CHO:      # Choléra — seuil épidémique très bas (déclaration immédiate)
+      seuil_alerte:     1
+      seuil_vigilance:  1
+    MEN:      # Méningite — seuil épidémique OMS (< 100 000 hab)
+      seuil_alerte:     5
+      seuil_vigilance:  3
+    TUB:      # Tuberculose
+      seuil_alerte:    10
+      seuil_vigilance:  7
+    VIH:      # VIH/SIDA
+      seuil_alerte:     8
+      seuil_vigilance:  5
+    ROU:      # Rougeole — seuil épidémique très bas
+      seuil_alerte:     3
+      seuil_vigilance:  2
+    RAG:      # Rage — tout cas = alerte (maladie mortelle)
+      seuil_alerte:     1
+      seuil_vigilance:  1
+
+  # Fenêtre temporelle de calcul (jours) pour la moyenne mobile
+  fenetre_calcul_jours: 28    # Moyenne sur 4 semaines glissantes
+
+# ──────────────────────────────────────────────
+# Ressources humaines
+# ──────────────────────────────────────────────
+ressources_humaines:
+  # Ratio patients / médecin (consultations par mois)
+  # Recommandation OMS pour l'Afrique subsaharienne : 1 médecin / 1000 hab
+  ratio_patients_medecin_cible:   50   # par mois pour 1 médecin
+  ratio_patients_medecin_alerte: 100   # > 100 patients/mois/médecin : surcharge
+
+  # Taux d'absentéisme du personnel (%)
+  absenteisme_normal:    10.0
+  absenteisme_alerte:    20.0
+  absenteisme_critique:  30.0
+
+# ──────────────────────────────────────────────
+# Prévisions
+# ──────────────────────────────────────────────
+previsions:
+  # Paramètres de la moyenne mobile pondérée
+  fenetre_mma_jours:     7     # Fenêtre de calcul en jours
+  poids_recents:         0.6   # 60% du poids sur les jours les plus récents
+  poids_regression:      0.4   # 40% du poids sur la régression linéaire
+
+  # Seuil d'alerte capacité prévisionnelle (% de la capacité lits)
+  seuil_alerte_prevision:    85.0  # > 85% de capacité prévue : alerte J+3
+  seuil_critique_prevision:  95.0  # > 95% : alerte critique
+
+  # Intervalles de confiance (± %)
+  ic_bas:   15.0   # Borne inférieure : prévision - 15%
+  ic_haut:  15.0   # Borne supérieure : prévision + 15%
+
+# ──────────────────────────────────────────────
+# Notifications et rapports
+# ──────────────────────────────────────────────
+notifications:
+  # Fréquence du rapport automatique
+  rapport_frequence: "hebdomadaire"   # hebdomadaire | quotidien | mensuel
+
+  # Jour du rapport hebdomadaire (0=Lundi, 6=Dimanche)
+  rapport_jour_semaine: 0             # Lundi matin
+
+  # Heure de génération
+  rapport_heure: "06:00"
+
+  # Destinataires (liste fictive pour la démo)
+  destinataires:
+    - "direction.sante@gouvernement.cg"
+    - "epidemio@sante-publique.cg"
+    - "pharmacie.nationale@onapharm.cg"
+
+  # Canaux d'alerte
+  canaux:
+    - email
+    - dashboard_powerbi

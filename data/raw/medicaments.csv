@@ -1,0 +1,51 @@
+code_medicament,nom_medicament,classe_therapeutique,forme_galenique,dosage,prix_unitaire_fcfa,stock_minimum_alerte,fournisseur
+ACT001,Artémether-Luméfantrine 20/120mg,Antipaludéen,Comprimé,20/120mg,3957,53,CAMPC
+ACT002,Artésunate injectable 60mg,Antipaludéen,Injectable,60mg,2496,435,Importation directe
+AMO001,Amoxicilline 500mg,Antibiotique,Comprimé,500mg,3482,325,LMI Congo
+CIP001,Ciprofloxacine 500mg,Antibiotique,Comprimé,500mg,4049,162,CAMPC
+MET001,Métronidazole 500mg,Antibiotique,Comprimé,500mg,3620,298,ONAPHARM
+AML001,Amlodipine 5mg,Antihypertenseur,Comprimé,5mg,3235,222,Importation directe
+ENP001,Énalapril 10mg,Antihypertenseur,Comprimé,10mg,1402,480,Importation directe
+HCT001,Hydrochlorothiazide 25mg,Antihypertenseur,Comprimé,25mg,1095,368,ONAPHARM
+MET002,Metformine 500mg,Antidiabétique,Comprimé,500mg,3277,353,ONAPHARM
+INS001,Insuline NPH 100UI/mL,Antidiabétique,Injectable,100UI/mL,737,379,Importation directe
+TDF001,Ténofovir/Emtricitabine/Efavirenz,Antirétroviral,Comprimé,Variable,1161,493,Importation directe
+ABC001,Abacavir/Lamivudine,Antirétroviral,Comprimé,Variable,1538,75,CAMPC
+RIF001,Rifampicine 150mg,Antituberculeux,Comprimé,150mg,3155,217,LMI Congo
+INH001,Isoniazide 100mg,Antituberculeux,Comprimé,100mg,3774,217,CAMPC
+PZA001,Pyrazinamide 500mg,Antituberculeux,Comprimé,500mg,3155,192,Importation directe
+PAR001,Paracétamol 500mg,Analgésique,Comprimé,500mg,2116,477,ONAPHARM
+IBU001,Ibuprofène 400mg,Analgésique,Comprimé,400mg,3902,59,ONAPHARM
+DIB001,Diclofénac 75mg,Analgésique,Injectable,75mg,2916,164,ONAPHARM
+MET003,Métoclopramide 10mg,Antiémétique,Comprimé,10mg,379,436,ONAPHARM
+OND001,Ondansétron 4mg,Antiémétique,Comprimé,4mg,2075,152,ONAPHARM
+MEB001,Mébendazole 100mg,Antiparasitaire,Comprimé,100mg,1298,172,LMI Congo
+ALB001,Albendazole 400mg,Antiparasitaire,Comprimé,400mg,3929,392,ONAPHARM
+VAC001,"Vaccin anti-paludéen RTS,S",Vaccin,Injectable,Variable,4670,161,Importation directe
+VAC002,Vaccin DTP-HepB-Hib,Vaccin,Injectable,Variable,2149,442,CAMPC
+VAC003,Vaccin contre la rougeole,Vaccin,Injectable,Variable,1424,360,ONAPHARM
+SRO001,Sels de Réhydratation Orale,Soluté de réhydratation,Sachet,Variable,1391,209,ONAPHARM
+SRL001,Soluté de Ringer Lactate 500mL,Soluté de réhydratation,Perfusion,500mL,4790,63,CAMPC
+VIT001,Vitamine A 200 000 UI,Vitamines,Capsule,UI,4766,396,Importation directe
+VIT002,Acide folique 5mg,Vitamines,Comprimé,5mg,3299,416,LMI Congo
+ZIN001,Zinc 20mg,Vitamines,Comprimé,20mg,672,353,LMI Congo
+FER001,Sulfate ferreux 200mg,Vitamines,Comprimé,200mg,884,406,CAMPC
+COT001,Cotrimoxazole 480mg,Antibiotique,Comprimé,480mg,4968,462,ONAPHARM
+DOX001,Doxycycline 100mg,Antibiotique,Comprimé,100mg,4686,450,ONAPHARM
+CLO001,Cloxacilline 500mg,Antibiotique,Comprimé,500mg,2894,322,Importation directe
+GEN001,Gentamicine 80mg/2mL,Antibiotique,Injectable,80mg/2mL,3085,85,CAMPC
+CAR001,Carbamazépine 200mg,Analgésique,Comprimé,200mg,153,484,Importation directe
+DIB002,Diazépam 10mg/2mL,Analgésique,Injectable,10mg/2mL,4065,104,Importation directe
+OXY001,Ocytocine 10UI/mL,Antiémétique,Injectable,10UI/mL,3017,375,Importation directe
+ERG001,"Ergométrine 0,2mg",Antiémétique,Injectable,"0,2mg",1303,272,LMI Congo
+KET001,Kétamine 500mg/10mL,Analgésique,Injectable,500mg/10mL,4324,383,CAMPC
+PRO001,Propofol 200mg/20mL,Analgésique,Injectable,200mg/20mL,4458,446,Importation directe
+HEP001,Héparine sodique 5000UI/mL,Antibiotique,Injectable,5000UI/mL,3858,273,CAMPC
+OML001,Oméprazole 20mg,Analgésique,Comprimé,20mg,2690,486,LMI Congo
+CEF001,Céfazoline 1g,Antibiotique,Injectable,1g,759,192,Importation directe
+CRO001,Ceftriaxone 1g,Antibiotique,Injectable,1g,2047,434,Importation directe
+AMP001,Ampicilline 500mg,Antibiotique,Comprimé,500mg,4718,362,Importation directe
+NYS001,Nystatine 100 000 UI,Antiparasitaire,Comprimé,UI,2805,64,Importation directe
+FLU001,Fluconazole 150mg,Antiparasitaire,Comprimé,150mg,2712,143,Importation directe
+PRI001,"Primaquine 7,5mg",Antipaludéen,Comprimé,"7,5mg",1787,231,CAMPC
+CLO002,Chloroquine 250mg,Antipaludéen,Comprimé,250mg,2838,193,CAMPC

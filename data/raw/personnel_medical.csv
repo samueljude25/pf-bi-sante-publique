@@ -1,0 +1,51 @@
+id_personnel,nom,prenom,sexe,date_naissance,role,specialite,id_structure,date_embauche,statut,telephone
+PER001,Loubassou,Firmin,M,1991-03-23,Pharmacien(ne),Laboratoire,HS012,2017-11-30,Actif,+242 064679591
+PER002,Moussoki,Désiré,M,1967-02-11,Pédiatre,Pédiatrie,HS013,2006-11-09,Actif,+242 068082668
+PER003,Kibangou,Vianney,M,1988-09-26,Cardiologue,Radiologie,HS008,2000-07-07,Actif,+242 065476583
+PER004,Loemba,Bénédicte,F,1985-05-09,Aide-soignant(e),Médecine générale,HS003,2011-10-25,Formation,+242 063997281
+PER005,Koubemba,Parfait,M,1973-12-03,Gynécologue,Gynécologie-Obstétrique,HS010,2016-10-09,Actif,+242 069897858
+PER006,Ngoubili,Henri,M,1970-01-07,Chirurgien(ne),Pharmacie,HS001,2013-10-17,Actif,+242 061971823
+PER007,Bitsindou,Gaston,M,1986-10-20,Pédiatre,Pédiatrie,HS012,2005-08-22,Actif,+242 068973915
+PER008,Makaya,Landry,M,1974-07-03,Cardiologue,Dermatologie,HS007,2009-01-08,Actif,+242 067693979
+PER009,Makaya,Pascaline,F,1976-02-14,Chirurgien(ne),Chirurgie,HS002,2002-11-15,Actif,+242 061352896
+PER010,Taty,Gaston,M,1996-10-02,Médecin généraliste,Médecine générale,HS002,2010-04-08,Actif,+242 061527021
+PER011,Makaya,Clarisse,F,1995-01-04,Infirmier(ère),Ophtalmologie,HS005,2009-08-11,Formation,+242 063219824
+PER012,Moussoki,Hortense,F,1969-03-26,Aide-soignant(e),Pédiatrie,HS004,2019-05-03,Actif,+242 068106470
+PER013,Nkaya,Pascaline,F,1994-04-25,Médecin généraliste,Pédiatrie,HS011,2002-09-20,Congé,+242 066692553
+PER014,Poaty,Hyacinthe,M,1985-02-15,Infirmier(ère),Gynécologie-Obstétrique,HS009,2018-12-04,Actif,+242 065673212
+PER015,Bitsindou,Hortense,F,1989-09-08,Chirurgien(ne),Pédiatrie,HS013,2002-04-08,Formation,+242 061247595
+PER016,Nzaba,Hyacinthe,M,1986-08-05,Aide-soignant(e),Chirurgie,HS008,2017-12-27,Actif,+242 063762152
+PER017,Kibangou,Marie,F,1985-05-30,Pharmacien(ne),Radiologie,HS015,2018-12-22,Formation,+242 069164991
+PER018,Loemba,Gervais,M,1990-12-25,Infirmier(ère),Dermatologie,HS001,2002-09-25,Actif,+242 061959074
+PER019,Moussoki,Gaston,M,1988-10-28,Gynécologue,Gynécologie-Obstétrique,HS015,2002-07-20,Formation,+242 062344047
+PER020,Mpassi,Rodrigue,M,1975-07-21,Pédiatre,Laboratoire,HS011,2005-05-18,Formation,+242 065130808
+PER021,Bitsindou,Henri,M,1991-03-08,Aide-soignant(e),Cardiologie,HS011,2014-03-11,Actif,+242 064426900
+PER022,Mouanda,Hortense,F,1995-02-17,Aide-soignant(e),Radiologie,HS003,2020-07-05,Actif,+242 062217071
+PER023,Mpassi,Yves,M,1968-04-15,Cardiologue,Dermatologie,HS002,2009-07-24,Formation,+242 065449324
+PER024,Bitsindou,Théodore,M,1977-10-14,Infirmier(ère),Gynécologie-Obstétrique,HS006,2019-08-28,Formation,+242 066075395
+PER025,Loemba,Firmin,M,1971-01-10,Pédiatre,Radiologie,HS015,2005-03-06,Actif,+242 063607983
+PER026,Mpassi,Justine,F,1980-05-19,Infirmier(ère),Chirurgie,HS012,2011-11-04,Formation,+242 069196204
+PER027,Bitsindou,Sandrine,F,1977-05-31,Aide-soignant(e),Médecine générale,HS014,2000-02-28,Actif,+242 063194789
+PER028,Nkaya,Fortunée,F,1996-08-27,Chirurgien(ne),Laboratoire,HS009,2000-06-07,Actif,+242 062262382
+PER029,Ngoma,Firmin,M,1989-10-14,Technicien de laboratoire,Gynécologie-Obstétrique,HS010,2019-04-12,Actif,+242 061701771
+PER030,Ngoma,Mireille,F,1995-08-06,Technicien de laboratoire,Chirurgie,HS004,2004-08-11,Actif,+242 067817881
+PER031,Nzaba,Hyacinthe,M,1983-07-01,Sage-femme,Médecine générale,HS015,2008-01-17,Actif,+242 067907400
+PER032,Nzaba,Landry,M,1966-09-27,Pédiatre,Ophtalmologie,HS007,2009-12-23,Actif,+242 068722606
+PER033,Taty,Justine,F,1994-08-10,Infirmier(ère),Chirurgie,HS001,2017-11-15,Actif,+242 065674183
+PER034,Massamba,Landry,M,1995-06-26,Gynécologue,Dermatologie,HS007,2014-11-08,Actif,+242 062935113
+PER035,Ndinga,Fortunée,F,1969-11-12,Pharmacien(ne),Cardiologie,HS001,2019-06-29,Actif,+242 066262632
+PER036,Makaya,Véronique,F,1990-11-12,Pédiatre,Chirurgie,HS007,2011-06-05,Actif,+242 068315831
+PER037,Loubassou,Désiré,M,1984-05-07,Infirmier(ère),Pédiatrie,HS006,2014-10-23,Formation,+242 066266630
+PER038,Makaya,Parfait,M,1983-04-28,Pharmacien(ne),Pharmacie,HS011,2018-01-18,Actif,+242 063135534
+PER039,Dzabana,Xavier,M,1998-07-24,Aide-soignant(e),Gynécologie-Obstétrique,HS011,2013-07-01,Congé,+242 061006810
+PER040,Poaty,Justine,F,1991-01-07,Aide-soignant(e),Cardiologie,HS013,2014-06-15,Congé,+242 068411939
+PER041,Makaya,Grâce,F,1998-01-05,Chirurgien(ne),Gynécologie-Obstétrique,HS013,2003-10-21,Actif,+242 069647849
+PER042,Wabela,Clarisse,F,1978-12-04,Infirmier(ère),Chirurgie,HS011,2008-12-06,Actif,+242 061409790
+PER043,Moussoki,Hyacinthe,M,1968-04-08,Cardiologue,Ophtalmologie,HS014,2018-08-04,Formation,+242 064262081
+PER044,Kibangou,Rachel,F,1994-06-06,Infirmier(ère),Médecine générale,HS003,2004-10-12,Congé,+242 064671545
+PER045,Bouanga,Désiré,M,1976-03-06,Médecin généraliste,Pédiatrie,HS009,2020-06-22,Actif,+242 068795419
+PER046,Mpassi,Pascaline,F,1989-07-30,Gynécologue,Ophtalmologie,HS007,2007-02-20,Congé,+242 068550917
+PER047,Koubemba,Hortense,F,1988-05-20,Pharmacien(ne),Ophtalmologie,HS013,2010-09-24,Actif,+242 068379837
+PER048,Taty,Parfait,M,1979-05-06,Pharmacien(ne),Dermatologie,HS006,2003-08-13,Actif,+242 063530518
+PER049,Bikouta,Vianney,M,1974-08-07,Sage-femme,Pédiatrie,HS012,2018-08-11,Congé,+242 066551268
+PER050,Ngoma,Odette,F,1983-11-06,Infirmier(ère),Laboratoire,HS014,2000-11-16,Formation,+242 067381734

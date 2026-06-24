@@ -1,0 +1,16 @@
+id_structure,nom_structure,type_structure,ville,region,capacite_lits,service_urgences,latitude,longitude,date_creation
+HS001,Hôpital Général de Brazzaville,Hôpital général,Brazzaville,Brazzaville,300,Oui,-1.024,11.6751,1972-05-03
+HS002,Hôpital de Base de Pointe-Noire,Hôpital de référence,Pointe-Noire,Kouilou,200,Oui,-3.7858,12.4768,1964-08-06
+HS003,Centre de Santé Intégré Moungali,Centre de santé intégré,Brazzaville,Brazzaville,80,Non,-0.7631,17.7453,1963-11-25
+HS004,Centre de Santé Intégré Bacongo,Centre de santé intégré,Brazzaville,Brazzaville,60,Non,-1.3666,11.7225,1964-03-15
+HS005,Hôpital Général de Dolisie,Hôpital général,Dolisie,Niari,150,Oui,-3.9695,15.0375,1961-03-10
+HS006,Centre de Santé Intégré Owando,Centre de santé intégré,Owando,Cuvette,50,Non,-1.5713,16.5121,1991-06-17
+HS007,Dispensaire Rural d'Impfondo,Dispensaire,Impfondo,Likouala,30,Non,-1.6854,13.0431,1986-06-07
+HS008,Maternité de Référence de Brazzaville,Maternité,Brazzaville,Brazzaville,100,Oui,-3.5527,17.5851,1994-01-14
+HS009,Centre de Santé Intégré Ouesso,Centre de santé intégré,Ouesso,Sangha,45,Non,0.1407,16.387,1975-04-06
+HS010,Dispensaire de Sibiti,Dispensaire,Sibiti,Lékoumou,25,Non,-3.5549,13.0072,1994-04-01
+HS011,Hôpital de District de Kinkala,Hôpital général,Kinkala,Pool,80,Oui,-3.1438,12.1492,1964-05-03
+HS012,Centre de Santé Intégré Madingou,Centre de santé intégré,Madingou,Bouenza,40,Non,-2.9871,13.9077,1971-11-12
+HS013,Dispensaire de Mossendjo,Dispensaire,Mossendjo,Niari,20,Non,0.1499,16.6081,1984-01-20
+HS014,Centre de Santé Intégré Talangaï,Centre de santé intégré,Brazzaville,Brazzaville,70,Non,-4.6262,17.9561,1963-07-15
+HS015,Hôpital Général de Pointe-Noire Nord,Hôpital général,Pointe-Noire,Kouilou,180,Oui,-1.6357,17.3058,1987-09-29
